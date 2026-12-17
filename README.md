@@ -37,6 +37,8 @@ Every Protocolis run is a first visit: the system kept no memory of any site and
 
 ## What is not here
 
+**December 2026 update** — You can now [install Protocolis and inspect the source](https://github.com/protocolis-labs/engine) under BUSL 1.1. The November kit reproduces the calculations from earlier runs. It does not rerun those tasks on the current engine. The original November access note follows.
+
 The engine's source code and internal records are not published. The recorded runs are provided on request for
 replication. Access to the system itself, for running it on sites of your own choosing, can be requested at protocolis.co.
 
